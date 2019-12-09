@@ -22,5 +22,5 @@
 ### Messages
 * `POST/` `api/messages/` `MessagesController#create` - Create new message
 * `PATCH/`  `api/message/:id` `MessagesController#update` - Update message
-* `GET/`  `api/messages/:id` `ChannelsController#show` - Show Message
+* `GET/`  `api/messages/` `ChannelsController#index` - All Messages
 * `DELETE/`  `api/messages/:id` `MessagesController#delete` - Delete Message
