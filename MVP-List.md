@@ -1,9 +1,9 @@
 ### 1. Hosting on Heroku (12/09/19)
-### 2. New account creation, login, and guest/demo login (12/10/19, 2 days)
+### 2. New account creation, login, and guest/demo login (12/11/19, 2 days)
 * Users can sign up, login, and logout
 * Option for demo login so user does not need to create new account
 * Users cannot engage in live chat, channels, or dms without being logged in
-### 3. Live chat (12/13/19, 3 days)
+### 3. Live chat (12/13/19, 2 days)
 * Users can create messages that appear live - without refreshing the page
 * Messages are persisted to the database
 * Logged in users can edit their own messages
